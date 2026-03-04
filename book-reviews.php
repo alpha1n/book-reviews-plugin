@@ -15,3 +15,4 @@ defined( 'ABSPATH' ) || exit;
 
 //Load post type registration 
 require_once plugin_dir_path( __FILE__ ) . 'includes/post-types.php';
+require_once plugin_dir_path( __FILE__ ) . 'includes/meta-boxes.php';
