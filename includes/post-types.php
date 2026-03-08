@@ -57,7 +57,7 @@
       'rewrite' => array( 'slug' => 'book-review' ),
     );
 
-    register_post_type( 'book-review', $args );
+    register_post_type( 'book_review', $args );
   }
 
   add_action( 'init', 'register_book_review_cpt' );
