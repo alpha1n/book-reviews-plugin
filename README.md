@@ -4,14 +4,14 @@ A wordpress plugin built progressively for advancing from intermediate to advanc
 
 ## Content
 
-Custom Post Types + Meta Boxes 
-Settings API 
-AJAX
-Custom Database Tables
-OOP Refactor
-REST API
-Gutenberg Block
-Performance + Security 
+- [x] Custom Post Types + Meta Boxes 
+- [ ] Settings API 
+- [ ] AJAX
+- [ ] Custom Database Tables
+- [ ] OOP Refactor
+- [ ] REST API
+- [ ] Gutenberg Block
+- [ ] Performance + Security 
 ```
 
 **`.gitignore`**
