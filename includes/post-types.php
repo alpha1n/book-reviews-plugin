@@ -61,3 +61,32 @@
   }
 
   add_action( 'init', 'register_book_review_cpt' );
+
+  /**
+   * load_book_review_template()
+   * 
+   * The 'single_template' filter lets plugins supply a template 
+   * when the active theme doesn't have one.
+   * Theme templates always take priority - we only step in as a fallback 
+   * 
+   * @param string $template Path to the template WP resolved so far.
+   * @return string Our template path if applicable, otherwise unchanged
+   */
+
+  function load_book_review_template( $template )
+  {
+    if( is_singular( 'book_review' ) )
+    {
+      $plugin_template = plugin_dir_path( dirname( __FILE__ ) ) . 'templates/single-book-review.php';
+
+      if( file_exists( $plugin_template ) ) 
+      {
+        return $plugin_template;
+      }
+    }
+
+    return $template;
+  }
+
+  add_filter( 'single_template', 'load_book_review_template' ) ;
+
